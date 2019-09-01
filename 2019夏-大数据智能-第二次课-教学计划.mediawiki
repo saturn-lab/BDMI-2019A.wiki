@@ -1,0 +1,4 @@
+
+基本查找结构: Binary Search Tree, Red-Black Tree, 2-3-4 Tree, B+ tree, Hashing.
+
+查找是数据系统的基础操作，在树结构或位图索引结构上构建的索引系统是数据管理系统的引擎。

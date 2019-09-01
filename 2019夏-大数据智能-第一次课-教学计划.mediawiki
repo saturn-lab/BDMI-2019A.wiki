@@ -1,0 +1,4 @@
+
+回顾基本的排序算法，基本排序算法：InsertionSort,QuickSort, MergeSort, BucketSort 等。
+
+排序是数据系统的基本操作，算法到结构的变化。衍生出了BST二元搜索树、红黑树等；

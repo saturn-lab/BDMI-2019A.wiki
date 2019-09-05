@@ -3,17 +3,18 @@
 
 
 =2=
+算法思想
 
-how to multiply two integers? 
+*how to multiply two integers? 
 
-https://en.wikipedia.org/wiki/Multiplication_algorithm
+ https://en.wikipedia.org/wiki/Multiplication_algorithm
 
-how to calculate pi?
- 
-https://en.wikipedia.org/wiki/Approximations_of_π 
+*how to calculate pi?
+
+ https://en.wikipedia.org/wiki/Approximations_of_π 
 
 =3=
 
 回顾基本的排序算法，基本排序算法：InsertionSort,QuickSort, MergeSort, BucketSort 等。
 
-排序是数据系统的基本操作，算法到结构的变化。衍生出了BST二元搜索树、红黑树等；
+排序是数据系统的基本操作，算法到结构的变化。衍生出了二元搜索树（BST）、红黑树（RBT）等；

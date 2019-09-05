@@ -1,8 +1,14 @@
 =1 简介=
 [[2019秋-大数据智能-课前准备 |课程准备]]，课程内容介绍，实验环境，人工智能平台
 
+=2 编程语言=
+命令式与申明式
 
-=2 算法=
+Python：命令式
+
+Haskell：函数式编程 
+
+=3 算法=
 算法思想
 
 *how to multiply two integers? 
@@ -13,7 +19,7 @@
 
  https://en.wikipedia.org/wiki/Approximations_of_π 
 
-=3 排序=
+=4 排序=
 
 回顾基本的排序算法，基本排序算法：InsertionSort,QuickSort, MergeSort, BucketSort 等。
 

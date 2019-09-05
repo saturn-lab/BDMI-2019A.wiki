@@ -15,6 +15,7 @@ Princeton: [http://www.cs.princeton.edu/~dpw/cos441-11/index.html CS-441: Progra
 Stanford: [http://www.scs.stanford.edu/16wi-cs240h/ functional systems in Haskell]
 
 =教程=
+[http://learnyouahaskell.com/ Learn_You_a_Haskell_for_Great_Good (LYAHFGG)]
 
 [http://book.realworldhaskell.org/ Real_World_Haskell]
 

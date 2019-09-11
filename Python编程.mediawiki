@@ -2,7 +2,11 @@
 
 [[Programming Program]]
 
-=python语言=
+=Python语言=
+
+==Python安装==
+
+[[Python_安装]]
 
 ==集成开发环境IDE==
 
@@ -12,10 +16,6 @@
  （1）Visual Studio Code/ Notepad++文件编辑器 / Sublime 文本编辑器；
 
  （2）Git-bash安装程序；
-
-=Python安装=
-
-[[Python_安装]]
 
 ==Jupyter安装==
 

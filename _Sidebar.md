@@ -1,1 +1,1 @@
-BDMI-2019 Autumn
+BDMI-2019 Autumn AI lab
